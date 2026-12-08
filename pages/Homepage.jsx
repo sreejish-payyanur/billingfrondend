@@ -35,16 +35,21 @@ const upload=async()=>{
     }
 }
     return<>
-    <div>
-        <div>
+    <div className='homepage'>
+        <div className='heading'>
              <h1>e_billing</h1><br/>
              <h2>shop name</h2>
         </div>
-        <div>
-            customer name:<input type="text" onChange={e=>setcustomername(e.target.value)}></input><br/>
-            phone no.    :<input type="number" onChange={e=>setphonenumber(e.target.value)}></input><br/>
+        <div className='main' style={{height:"400px", width:"100%"}}>
+          <div style={{display:"flex", flexDirection:"column"}}>
+          <nav> customer name:<input type="text" onChange={e=>setcustomername(e.target.value)}></input><br/></nav>
+          <nav style={{display:"flex", justifyContent:"space-between"}}> phone no.    :<input type="number" onChange={e=>setphonenumber(e.target.value)}></input><br/></nav>          
+          </div>
+                    
+           <nav>
             <button onClick={upload}>submit</button>
             <button><Link to="/billing">next</Link></button>
+          </nav> 
         </div>
         
             
