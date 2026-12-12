@@ -34,6 +34,7 @@ const upload=async()=>{
        alert("error")
     }
 }
+
     return<>
     <div className='homepage'>
         <div className='heading'>
@@ -50,6 +51,7 @@ const upload=async()=>{
             <button onClick={upload}>submit</button>
             <button><Link to="/billing">next</Link></button>
           </nav> 
+         
         </div>
         
             
